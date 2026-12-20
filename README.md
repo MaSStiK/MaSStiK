@@ -5,7 +5,7 @@
 <!-- https://profile-readme-generator.com/ -->
 
 # 👩‍💻 About Me
-<p align="left">I'm Matvey Ovchinnikov from Russia, but now living in France for over 2 years<br><br>- 🔭 I'm working as Web Developer<br>- 📚 I also develop bots for VK and Telegram<br>- 🎨 Recently I started learning Blender</p>
+<p align="left">I'm Matvey Ovchinnikov from Russia, but now living in France for over 2 years<br><br>- 🔭 I specialize in Web Developer<br>- 📚 I’ve also developed bots for VK and Telegram<br>- 🎨 I'm learning Blender and would like to learn how to create in both 2D and 3D</p>
 
 # 💻 Tech Stack:
 <div align="left">
